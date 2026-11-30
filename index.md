@@ -71,7 +71,7 @@ FI-00014 University of Helsinki, Finland<br/>
 
 ### Books
 
-H. Tenkanen, V. Heikinheimo, and **D. M. Whipp**. *Introduction to Python for Geographic Data Analysis*. CRC Press (expected publication in 2026). ***In progress***, online at [https://pythongis.org/](https://pythongis.org/).
+H. Tenkanen, V. Heikinheimo, and **D. M. Whipp**. *Introduction to Python for Geographic Data Analysis*. CRC Press (expected publication in 2027). ***In progress***, online at [https://pythongis.org/](https://pythongis.org/).
 
 <!--
 ### Journal articles, in preparation
@@ -94,7 +94,7 @@ D. Grujic, M. Bernet, I. Coutand, and **D. M. Whipp**. Conductive Thermal Relaxa
 
 D. A. Kellett<sup>&dagger;</sup> and **D. M. Whipp**<sup>&dagger;</sup>. Simplified modeling of the impact of lithospheric-scale geological processes on thermal histories and low-temperature thermochronometers. *Geochronology*, 8, 423–445, doi: [10.5194/gchron-8-423-2026](https://doi.org/10.5194/gchron-8-423-2026), 2026.
 
-V. Peltonen\*,  S. Kultti, **D. Whipp**, V. Rinterknecht, F. Schenk, and J. P. Lunkka. Hidden in the Outliers: Reassessing geochronological evidence of the last deglaciation of the Finnish sector of the Fennoscandian Ice Sheet. *Boreas*, **in press**.
+V. Peltonen\*,  S. Kultti, **D. Whipp**, V. Rinterknecht, F. Schenk, and J. P. Lunkka. Hidden in the Outliers: Reassessing geochronological evidence of the last deglaciation of the Finnish sector of the Fennoscandian Ice Sheet. *Boreas*, doi: [10.1111/bor.70098](https://doi.org/10.1111/bor.70098), 2026.
 
 **D. M. Whipp**, B. Gérard, S. Laaksonen, D. A. Kellett. Technical note: Tc1D - a 1D thermal and thermochronometer age prediction model. *Geochronology*, 8, 627–643, doi: [10.5194/gchron-8-627-2026](https://doi.org/10.5194/gchron-8-627-2026), 2026.
 
