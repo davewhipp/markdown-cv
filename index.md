@@ -95,7 +95,7 @@ D. Grujic, M. Bernet, I. Coutand, and **D. M. Whipp**. Conductive Thermal Relaxa
 
 D. A. Kellett<sup>&dagger;</sup> and **D. M. Whipp**<sup>&dagger;</sup>. Simplified modeling of the impact of lithospheric-scale geological processes on thermal histories and low-temperature thermochronometers. *Geochronology*, 8, 423–445, doi: [10.5194/gchron-8-423-2026](https://doi.org/10.5194/gchron-8-423-2026), 2026.
 
-K. Thompson, K. Lang, **D. Whipp**, C. Glotzbach, U. Ring, P. Kamp, and T. Ehlers. Constraining exhumation rate histories of the Southern Alps of Aotearoa New Zealand with single-grain, multi-method detrital thermochronometry . *Earth and Planetary Science Letters*, **accepted**.
+K. Thompson, K. Lang, **D. Whipp**, C. Glotzbach, U. Ring, P. Kamp, and T. Ehlers. New constraints on Southern Alps exhumation from detrital zircon fission-track and (U-Th/He) multi-method thermochronometry, Aotearoa New Zealand. *Earth and Planetary Science Letters*, **accepted**.
 
 **D. M. Whipp**, B. Gérard, S. Laaksonen, D. A. Kellett. Technical note: Tc1D - a 1D thermal and thermochronometer age prediction model. *Geochronology*, 8, 627–643, doi: [10.5194/gchron-8-627-2026](https://doi.org/10.5194/gchron-8-627-2026), 2026.
 
