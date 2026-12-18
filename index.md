@@ -88,14 +88,14 @@ S. Kelly\*, D. Kellett, I. Coutand, D. Grujic, and **D. Whipp**. Heating from Ab
 `2027`
 V. Peltonen\*,  S. Kultti, **D. Whipp**, V. Rinterknecht, F. Schenk, and J. P. Lunkka. Hidden in the Outliers: Reassessing geochronological evidence of the last deglaciation of the Finnish sector of the Fennoscandian Ice Sheet. *Boreas*, 56: e70098, doi: [10.1111/bor.70098](https://doi.org/10.1111/bor.70098), 2027.
 
+K. Thompson, K. Lang, **D. Whipp**, C. Glotzbach, U. Ring, P. Kamp, and T. Ehlers. New constraints on Southern Alps exhumation from detrital zircon fission-track and (U-Th/He) multi-method thermochronometry, Aotearoa New Zealand. *Earth and Planetary Science Letters*, 700, 120548, doi: [10.1016/j.epsl.2026.120548](https://doi.org/10.1016/j.epsl.2026.120548), 2027.
+
 `2026`
 M. Ghadimi, A. Hooper, and **D. M. Whipp**. Deformation of the Taleqan Dam, Iran, from InSAR and Ground Observations. *Sustanability*, doi: [10.3390/su18010173](https://doi.org/10.3390/su18010173), 2026.
 
 D. Grujic, M. Bernet, I. Coutand, and **D. M. Whipp**. Conductive Thermal Relaxation Following Thrust Cessation as a Driver of Ultra-Rapid Cooling. *Journal of Structural Geology*, doi: [10.1016/j.jsg.2026.105699](https://doi.org/10.1016/j.jsg.2026.105699), 2026.
 
 D. A. Kellett<sup>&dagger;</sup> and **D. M. Whipp**<sup>&dagger;</sup>. Simplified modeling of the impact of lithospheric-scale geological processes on thermal histories and low-temperature thermochronometers. *Geochronology*, 8, 423–445, doi: [10.5194/gchron-8-423-2026](https://doi.org/10.5194/gchron-8-423-2026), 2026.
-
-K. Thompson, K. Lang, **D. Whipp**, C. Glotzbach, U. Ring, P. Kamp, and T. Ehlers. New constraints on Southern Alps exhumation from detrital zircon fission-track and (U-Th/He) multi-method thermochronometry, Aotearoa New Zealand. *Earth and Planetary Science Letters*, **accepted**.
 
 **D. M. Whipp**, B. Gérard, S. Laaksonen, D. A. Kellett. Technical note: Tc1D - a 1D thermal and thermochronometer age prediction model. *Geochronology*, 8, 627–643, doi: [10.5194/gchron-8-627-2026](https://doi.org/10.5194/gchron-8-627-2026), 2026.
 
